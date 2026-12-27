@@ -1,0 +1,7 @@
+# Exclude index.html from the GitHub Languages bar (keeps Pages working normally)
+index.html linguist-detectable=false
+
+# Want to relabel it as a single language instead?
+# Add a "#" before the line above, and remove the "#" from ONE line below:
+# index.html linguist-language=JavaScript
+# index.html linguist-language=CSS
